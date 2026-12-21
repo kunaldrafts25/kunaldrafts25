@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title description">
+<title id="title">Kunal Singh — AI Engineer</title>
+<desc id="description">A dark navy banner with an abstract network of interconnected system nodes and the words AI Engineer, Machine Learning, Systems Engineering.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1424"/><stop offset="1" stop-color="#111E32"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#52E2C4"/><stop offset="1" stop-color="#73A5FF"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8CA7C5" stroke-opacity=".075"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#37D7B9" stop-opacity=".18"/><stop offset="1" stop-color="#37D7B9" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#bg)" stroke="#273952" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="306" rx="17" fill="url(#grid)"/>
+<ellipse cx="966" cy="151" rx="245" ry="149" fill="url(#glow)"/>
+<path d="M64 58H124" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<text x="63" y="113" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4" font-weight="700" fill="#66E7CD">AI ENGINEERING • OPEN SOURCE</text>
+<text x="60" y="183" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="700" letter-spacing="-2.5" fill="#F4F8FF">Kunal Singh</text>
+<text x="64" y="227" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#B1C4DC">Intelligent systems. Applied ML. Developer infrastructure.</text>
+<path d="M64 260H674" stroke="#40546F" stroke-opacity=".55"/>
+<text x="64" y="285" font-family="monospace" font-size="13" letter-spacing="1.4" fill="#91A5BE">BUILD  /  VALIDATE  /  SHIP</text>
+<g fill="none" stroke="#78ACBE" stroke-opacity=".47" stroke-width="1.6">
+  <circle cx="963" cy="147" r="99" stroke-dasharray="3 8"/>
+  <circle cx="963" cy="147" r="72" stroke-opacity=".2"/>
+  <path d="M963 147L850 68M963 147L1068 65M963 147L1109 155M963 147L1057 244M963 147L841 230M963 147L807 149M850 68L807 149L841 230M1068 65L1109 155L1057 244"/>
+</g>
+<g fill="#111F32" stroke="#6DE3C7" stroke-width="1.5">
+  <rect x="926" y="110" width="74" height="74" rx="14"/>
+  <rect x="829" y="47" width="42" height="42" rx="8"/>
+  <rect x="1047" y="44" width="42" height="42" rx="8" stroke="#85ACED"/>
+  <rect x="1088" y="134" width="42" height="42" rx="8"/>
+  <rect x="1036" y="223" width="42" height="42" rx="8" stroke="#85ACED"/>
+  <rect x="820" y="209" width="42" height="42" rx="8"/>
+  <rect x="786" y="128" width="42" height="42" rx="8" stroke="#85ACED"/>
+</g>
+<g fill="none" stroke="#A5CFE7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M947 136l-11 11 11 11M979 136l11 11-11 11M969 133l-12 28" stroke="#65E1C6" stroke-width="3"/>
+  <path d="M841 62h18M841 68h18M841 74h12"/>
+  <path d="M1060 56v18M1076 56v18M1058 65h20"/>
+  <circle cx="1109" cy="155" r="9"/><path d="M1109 146v18M1100 155h18"/>
+  <path d="M1047 242l7 7 13-13"/>
+  <path d="M831 237v-12l10-5 10 5v12l-10 5z"/>
+  <path d="M797 154l6-7 5 8 6-13 4 7"/>
+</g>
+<circle cx="963" cy="48" r="3" fill="#6DE3C7"/><circle cx="963" cy="246" r="3" fill="#83B3FF"/>
+</svg>
